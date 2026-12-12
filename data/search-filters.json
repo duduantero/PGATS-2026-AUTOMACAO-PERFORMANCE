@@ -1,0 +1,6 @@
+[
+  { "q": "Notebook", "minPrice": "100", "maxPrice": "5000" },
+  { "q": "Pro", "minPrice": "10", "maxPrice": "2000" },
+  { "q": "15", "minPrice": "20", "maxPrice": "3000" },
+  { "q": "", "minPrice": "10", "maxPrice": "500" }
+]

@@ -1,0 +1,57 @@
+Trabalho de Conclusão de Disciplina
+
+Automação de Testes de Performance com K6
+
+1. Descrição do Desafio
+
+Implemente um projeto de teste de performance utilizando a ferramenta K6.
+
+Você deve utilizar no seu teste os conceitos listados abaixo:
+
+Rampup e Rampdown (stages): Definição de estágios de carga.
+Think Time (sleep): Simulação do tempo de pausa do usuário.
+Checks: Validações de resposta das requisições.
+Thresholds: Critérios de aceitação e metas de performance.
+Geração dinâmica de dados: Dados únicos para cadastros sem repetição (ex.: usuários ou PETs).
+Reaproveitamento de dados: Uso de dados de requisições anteriores (ex.: token de autenticação).
+Variáveis de ambiente: Configuração dinâmica do ambiente de testes.
+Massa de dados externa (Data Driven): Leitura de arquivos externos via Shared Array.
+Uso da função setup: Preparação prévia do ambiente de teste.
+Métricas customizadas: Criação e acompanhamento de métricas próprias.
+Modelo fechado de carga: Carga baseada na quantidade de usuários virtuais (VUs).
+Modelo aberto de carga: Carga baseada na taxa de vazão (throughput).
+Modularização: Organização e estruturação em módulos reutili```záveis.
+
+2. Documentação e README
+
+O arquivo README.md do projeto deve conter uma explicação detalhada indicando onde cada um dos conceitos acima foi aplicado no código.
+
+Atenção: Se o conceito for implementado no teste mas não houver a devida explicação no README.md, haverá penalização na nota!
+
+3. Opções de API para Testes
+
+Você pode realizar o teste escolhendo uma das opções de API abaixo:
+API de eCommerce (Recomendada): Disponível em https://github.com/tiagotaq/ecommerce_performance_lab_api
+API Própria: Você pode utilizar sua própria API. Nesse caso, no repositório deve constar o código da API e uma pasta chamada "test" com uma subpasta "k6" contendo toda a estrutura dos testes de carga.
+API de PETs: Poderá ser utilizada a mesma API vista em aula. Nota: Ao optar por esta API, haverá o desconto de 1 (um) ponto na nota final.
+
+
+3.1. Bônus
+Se utilizar a API de eCommerce, note que ela possui alguns endpoints com lentidão e erros acentuados. Caso encontre e identifique pelo menos 2 desses problemas, você receberá 1 ponto extra.
+
+3.2. Objetivos de Nível de Serviço (SLO)
+
+Latência máxima esperada: Até 400 ms.
+1% de erros (erros da aplicação mesmo, não erros causados pelo teste ao enviar uma requisição inválida
+4. Entrega
+
+
+URL do repositório do projeto no GitHub
+Arquivo html do web dashboard de uma execução do teste
+[Bônus] Um documento com uma explicação, prints, relatórios, trechos do código fonte do teste e/ou outros tipos de evidências que mostrem o endpoint localizado, a request realizada para esse endpoint, e as métricas com valores acima do esperado. Imagine que você tenha encontrado um problema em um teste de carga e quer provar que encontrou esse problema.
+
+OBS: É necessário que o professor consiga rodar o teste. Se usar uma API própria, no repositório deve constar o código da API e uma pasta chamada chamada "test" com uma subpasta chamada "k6" contendo toda a estrutura dos testes de carga.
+
+
+Data limite de entrega: Até 13 de dez. de 2026 23:59 
+
